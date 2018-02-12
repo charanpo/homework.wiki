@@ -22,7 +22,7 @@ $ git init
 
 →Initialized empty Git repository in /xxx/xxx/xxx/.git/
 (xxxには指定したディレクトリが入ります。）
-
+```
 
 **2．ローカルリポジトリをgit hub上のリポジトリに紐づける**
 ```

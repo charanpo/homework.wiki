@@ -19,8 +19,9 @@ git hubの使用方法　　
 ・追加したいファイルのディレクトリまで移動し、以下のコマンドを打ち込む
 ```
 $ git init
-```
-Initialized empty Git repository in /mnt/c/homework/.git/
+
+→Initialized empty Git repository in /xxx/xxx/xxx/.git/
+(xxxには指定したディレクトリが入ります。）
 
 
 **2．ローカルリポジトリをgit hub上のリポジトリに紐づける**

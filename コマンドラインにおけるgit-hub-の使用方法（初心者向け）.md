@@ -21,7 +21,7 @@ git hubの使用方法
 $ git init
 ```
 Initialized empty Git repository in /mnt/c/homework/.git/
-```
+
 
 **2．ローカルリポジトリをgit hub上のリポジトリに紐づける**
 ```
